@@ -1,7 +1,7 @@
 import { useState } from "react";
 //this is code for student form
 const emptyForm = { name: "", email: "", course: "" };
-
+//student form
 function StudentForm({ initial, onSave, onCancel }) {
   const [form, setForm] = useState(
     initial
